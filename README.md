@@ -1,16 +1,22 @@
-## Hi there 👋
+## Hi, Welcome to my Github👋
+🪻 My name is **Ngân**, and I'm a **4th-year student** at **Ho Chi Minh City University of Transport**.
+- 🎓 My major in **Computer Networks and Data Communication** and i'm interested in **network systems, security and application development**.
+### 🧠 Skills & Tools
+- **Programming languages:** C, C++, Dart, Kotlin, Java, Python.
+- **Mobile development:** Flutter, Jetpack Compose.
+- **Networking:** Network design, subnetting, VLAN configuration.
+- **Tools:** Cisco Packet Tracer, Visual Studio code, Android Studio, Wireshark.    
+- **Other:** Git, Firebase, Figma.
+### 🫧 Project
+- **MyOutfits App**: A fashion social network app built with Flutter and Firebase (Authentication, Firestore, Cloud Functions, Algolia).
+- **Weather Forecast App**: Android app using Kotlin, Retrofit, OpenWeatherApi and Jetpack Compose to display real-time weather data.
+- **Network Design Project**: Designed a two-branch software company network using Cisco Packet Tracer — including subnetting, VLANs, and routing configuration.
+### 🚀 Career goal  
+- I aim to become a professional **Network Administrator**, with strong knowledge in **network systems, security and server management**.
+### 📭 Contact me
+📧 Mail: hoangnguyenthungan.16032004@gmail.com
 
-<!--
-**Ngannne163/Ngannne163** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🌐 Git: [ngannne1603](https://github.com/Ngannne163)
 
-Here are some ideas to get you started:
+🌍 Facebook: [Hoàng Nguyễn Thu Ngân](https://www.facebook.com/Nganne1603/)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
