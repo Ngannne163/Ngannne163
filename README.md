@@ -10,7 +10,7 @@
 - **MyOutfits App**: A fashion social network app built with Flutter and Firebase (Authentication, Firestore, Cloud Functions, Algolia).
 - **Weather Forecast App**: Android app using Kotlin, Retrofit, OpenWeatherApi and Jetpack Compose to display real-time weather data.
 ### 🚀 Career goal  
-- I aim to become a professional **Network Administrator**, with strong knowledge in **network systems, security and server management**.
+- I aim to become a professional **Manual QA Engineer / Software Tester**.
 ### 📭 Contact me
 📧 Mail: hoangnguyenthungan.16032004@gmail.com
 
